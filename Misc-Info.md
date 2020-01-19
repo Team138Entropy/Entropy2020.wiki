@@ -3,4 +3,4 @@ Getting Started WPILib Software: https://docs.wpilib.org/en/latest/docs/getting-
 GitHub cheat-sheet: https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf
 
 Getting Started with HomeBrew on the Mac: https://brew.sh/
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    <code>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"</code>
