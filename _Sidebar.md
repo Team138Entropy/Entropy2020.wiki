@@ -1,0 +1,3 @@
+Home
+Tenets
+Misc
