@@ -7,7 +7,7 @@ Climb - Y
 
 Quickturn - Right Bumper
 
-Shift Gear - START
+Shift Gear - Left Bumper
 
 # Operator Controller
 Turret Azimuth - D-Pad L/R
